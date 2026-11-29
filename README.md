@@ -10,7 +10,7 @@
   <b><i>alexey@varaxin:~$ whoami</i></b><br>
   Backend &amp; ML разработчик | Екатеринбург<br>
   Специализация: серверные сервисы, системы сбора данных, табличный ML и NLP<br>
-  Связь: <a href="https://t.me">@alexey_varaxin</a> | <code>var.2007alex@yandex.ru</code>
+  Связь: <a href="https://t.me/alexey_varaxin">@alexey_varaxin</a> | <code>var.2007alex@yandex.ru</code>
 </blockquote>
 
 
